@@ -1,0 +1,23 @@
+# Original datasets
+data/
+*.zip
+
+# Generated reports
+reports/
+
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration
+.env
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

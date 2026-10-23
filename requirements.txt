@@ -1,0 +1,7 @@
+# Reference Python interpreter: 3.14.2
+# Exact direct dependency versions used in the local environment
+numpy==2.4.1
+pandas==3.0.0
+scipy==1.17.0
+matplotlib==3.10.8
+pytest==9.1.1
